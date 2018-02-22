@@ -1,0 +1,1 @@
+WIP : Direct-X 10 D3D10.dll functions and and parameters
